@@ -1,0 +1,9 @@
+{
+  "uuid": "snowy@andre.github.io",
+  "name": "Snowy",
+  "description": "Interactive snowfall for GNOME Shell: snow piles up on windows, the dock and the screen bottom, shakes off, rolls into snowmen you can drag, throw and stack. Optional garlands and a rare train.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.snowy",
+  "version-name": "1.0",
+  "url": "https://github.com/andre/snowy"
+}
