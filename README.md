@@ -5,6 +5,6 @@ Interactive snowfall for GNOME Shell (Wayland/X11, 45–51). Snow piles on windo
 ```
 gnome-extensions pack --force && gnome-extensions install snowy@*.zip --force
 ```
-Log out/in, then `gnome-extensions enable snowy@andre.github.io`.
+Log out/in, then `gnome-extensions enable snowy@gavney.github.io`.
 
 Hold the cursor on the very bottom edge → snowball; move to roll, click a snowman to smash it.
